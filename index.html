@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ReVibe | Virtual Thrift Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🛍️ ReVibe</h1>
+  <p>Give pre-loved items a new vibe ♻️</p>
+  <div class="wishlist">
+    ❤️ Wishlist: <span id="wishlistCount">0</span>
+  </div>
+</header>
+
+<section class="filters">
+  <select id="categoryFilter">
+    <option value="all">All Categories</option>
+    <option value="clothing">Clothing</option>
+    <option value="books">Books</option>
+    <option value="accessories">Accessories</option>
+  </select>
+
+  <input type="range" id="priceFilter" min="100" max="2000" value="2000">
+  <span id="priceValue">₹2000</span>
+</section>
+
+<section class="products" id="productList"></section>
+
+<script src="script.js"></script>
+</body>
+</html>
